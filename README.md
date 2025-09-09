@@ -1,0 +1,2 @@
+# Jogo SuperTrunfo em C
+
